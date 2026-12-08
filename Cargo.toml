@@ -1,0 +1,33 @@
+[package]
+name = "minreos"
+version = "0.1.0"
+edition = "2024"
+description = "MinREOS - Minimum Rust Experimental Operating System"
+publish = false
+autobins = false   # main.rs is the library root, not a regular executable
+
+# The kernel is built as a static library (libminreos.a). The final
+# executable is produced by the linker (rust-lld), which combines entry.o
+# (assembly) with this library according to linker.ld. See the Makefile.
+[lib]
+path = "src/main.rs"
+crate-type = ["staticlib"]
+test = false
+bench = false
+
+[dependencies]
+# Only dependency: an 8x8 bitmap font (public domain, MIT license) used to
+# draw text on the UEFI graphical framebuffer. No `std`.
+font8x8 = { version = "0.3.1", default-features = false, features = ["unicode"] }
+
+[features]
+# Makes the kernel shut down QEMU when boot finishes (used by `make check`).
+qemu-exit = []
+
+# Without an operating system there is no way to "unwind" the stack on panic.
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+debug = true

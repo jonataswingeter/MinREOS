@@ -1,0 +1,6 @@
+# "Bare metal" target: x86_64 with no operating system.
+# - no libstd (only `core`)
+# - no SSE/float instructions (the kernel does not save those registers yet)
+# - no "red zone" (required to handle interrupts safely, v0.3)
+[build]
+target = "x86_64-unknown-none"
