@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! Text terminal: character grid, cursor, colors, scrolling.
 //!
 //! The terminal cannot draw anything by itself. It keeps a copy of the screen

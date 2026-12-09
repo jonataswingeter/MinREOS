@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! Graphical display (framebuffer) — what exists when booting via UEFI.
 //!
 //! The firmware (through GRUB) hands us a memory region where each screen

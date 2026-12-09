@@ -2,6 +2,8 @@
 name = "minreos"
 version = "0.1.0"
 edition = "2024"
+authors = ["Jonatas Wingeter"]
+license = "MIT"
 description = "MinREOS - Minimum Rust Experimental Operating System"
 publish = false
 autobins = false   # main.rs is the library root, not a regular executable

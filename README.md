@@ -3,6 +3,8 @@
 An experimental operating system written in **Assembly (NASM) + Rust**, built
 to learn the basic concepts of an OS hands-on.
 
+**Author:** Jonatas Wingeter · **License:** [MIT](LICENSE)
+
 - **Development:** Mac mini M1 (ARM) — cross-compiles and tests in QEMU.
 - **Real target:** Lenovo ThinkPad X1 Carbon (Intel Core i5, x86_64, UEFI) — boots from a USB stick.
 
@@ -321,3 +323,11 @@ a line buffer, echo characters and interpret simple commands (`help`,
 > (ports `0x60`/`0x64`). External **USB** keyboards rely on the firmware's
 > "USB legacy emulation" — which may not exist under UEFI. v0.2 should be
 > tested with the internal keyboard.
+
+## License
+
+Copyright (c) 2026 Jonatas Wingeter.
+
+MinREOS is released under the [MIT License](LICENSE).
+
+It uses the [`font8x8`](https://crates.io/crates/font8x8) crate, also MIT-licensed.

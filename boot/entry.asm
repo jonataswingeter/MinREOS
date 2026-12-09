@@ -1,3 +1,6 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Jonatas Wingeter
+
 ; =============================================================================
 ; entry.asm — MinREOS entry point (Minimum Rust Experimental Operating System)
 ; =============================================================================

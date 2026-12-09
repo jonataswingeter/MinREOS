@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! Low-level access to the x86_64 CPU (instructions Rust does not expose).
 //!
 //! On x86, some devices do not live in memory but in a separate address

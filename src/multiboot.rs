@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! Parsing of the Multiboot2 information structure.
 //!
 //! The bootloader hands us (in EBX -> second argument of kernel_main) the

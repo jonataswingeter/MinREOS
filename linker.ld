@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: MIT
+ * Copyright (c) 2026 Jonatas Wingeter */
+
 /*
  * linker.ld — Layout of the kernel in memory
  *

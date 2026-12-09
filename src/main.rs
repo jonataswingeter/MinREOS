@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! MinREOS — Minimum Rust Experimental Operating System (v0.1)
 //!
 //! This is the Rust entry point. When `kernel_main` is called,

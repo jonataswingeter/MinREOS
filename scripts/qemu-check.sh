@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Jonatas Wingeter
+
 # =============================================================================
 # qemu-check.sh — boots the kernel in QEMU without a window and checks the
 # serial output.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! Spinlock: the simplest possible lock.
 //!
 //! Without an operating system there is no `std::sync::Mutex`. A spinlock

@@ -1,4 +1,7 @@
 #!/bin/sh
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Jonatas Wingeter
+
 # =============================================================================
 # write-usb.sh — writes the MinREOS ISO to a USB stick to boot a real PC.
 #

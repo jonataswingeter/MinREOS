@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! VGA text mode display (legacy BIOS boot).
 //!
 //! The video card continuously reads a buffer (normally at 0xB8000).

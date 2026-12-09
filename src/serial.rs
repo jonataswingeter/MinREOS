@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Jonatas Wingeter
+
 //! COM1 serial port (16550 UART chip).
 //!
 //! Everything the kernel prints also goes out on the serial port. QEMU, with
